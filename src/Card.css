@@ -1,0 +1,12 @@
+.card{
+    background-color: rgb(7, 7, 75);
+    padding: 30px;
+    border-radius: 10px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+
+
+}
